@@ -28,6 +28,10 @@ export default function About() {
                 <img
                   src={aboutTeamImg}
                   alt="NovaLearn curriculum designers and educators reviewing wireframes together"
+                  width={1200}
+                  height={896}
+                  fetchPriority="high"
+                  decoding="async"
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover"
                 />

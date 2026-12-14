@@ -119,6 +119,10 @@ export default function Home() {
                 <img
                   src={heroWorkspaceImg}
                   alt="Students collaborating on laptops in a sunlit modern learning studio"
+                  width={1200}
+                  height={670}
+                  fetchPriority="high"
+                  decoding="async"
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover"
                 />
@@ -256,6 +260,10 @@ export default function Home() {
                 <img
                   src={courseStudioImg}
                   alt="Laptop showing code and wireframes alongside a handwritten study notebook"
+                  width={1200}
+                  height={896}
+                  loading="lazy"
+                  decoding="async"
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover"
                 />
