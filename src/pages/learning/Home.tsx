@@ -9,8 +9,8 @@ import {
   BookOpen,
   X,
 } from 'lucide-react';
-import heroWorkspaceImg from '../../assets/images/novalearn_hero_workspace_1796798221875.jpg';
-import courseStudioImg from '../../assets/images/novalearn_course_studio_1796798222332.jpg';
+import heroWorkspaceImg from '../../assets/images/novalearn_hero_workspace_1796798221875.webp';
+import courseStudioImg from '../../assets/images/novalearn_course_studio_1796798222332.webp';
 import {
   Course,
   CourseCategory,
@@ -119,10 +119,10 @@ export default function Home() {
                 <img
                   src={heroWorkspaceImg}
                   alt="Students collaborating on laptops in a sunlit modern learning studio"
-                  width={1200}
-                  height={670}
+                  width={960}
+                  height={536}
                   fetchPriority="high"
-                  decoding="async"
+                  decoding="sync"
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover"
                 />
@@ -260,10 +260,10 @@ export default function Home() {
                 <img
                   src={courseStudioImg}
                   alt="Laptop showing code and wireframes alongside a handwritten study notebook"
-                  width={1200}
-                  height={896}
-                  loading="lazy"
-                  decoding="async"
+                  width={960}
+                  height={717}
+                  loading="eager"
+                  decoding="sync"
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover"
                 />

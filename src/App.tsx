@@ -3,11 +3,12 @@ import { BrowserRouter, Navigate, Route, Routes, useLocation } from 'react-route
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import Home from './pages/learning/Home';
+import { loadAbout, loadContact, loadLogin, loadRegister, warmAssets } from './utils/prefetch';
 
-const About = lazy(() => import('./pages/learning/About'));
-const Contact = lazy(() => import('./pages/learning/Contact'));
-const Login = lazy(() => import('./pages/learning/Login'));
-const Register = lazy(() => import('./pages/learning/Register'));
+const About = lazy(loadAbout);
+const Contact = lazy(loadContact);
+const Login = lazy(loadLogin);
+const Register = lazy(loadRegister);
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -20,6 +21,10 @@ function ScrollToTop() {
 }
 
 export default function App() {
+  useEffect(() => {
+    warmAssets();
+  }, []);
+
   return (
     <BrowserRouter>
       <ScrollToTop />

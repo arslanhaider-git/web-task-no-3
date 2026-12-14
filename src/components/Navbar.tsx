@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link, NavLink } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
+import { prefetchRoute } from '../utils/prefetch';
 
 const navLinks = [
   { to: '/', label: 'Home' },
@@ -31,6 +32,8 @@ export default function Navbar() {
               key={item.to}
               to={item.to}
               end={item.to === '/'}
+              onMouseEnter={() => prefetchRoute(item.to)}
+              onFocus={() => prefetchRoute(item.to)}
               className={({ isActive }) =>
                 `whitespace-nowrap shrink-0 py-1 transition-colors border-b-2 ${
                   isActive
@@ -47,6 +50,8 @@ export default function Navbar() {
         <div className="hidden md:flex items-center shrink-0">
           <Link
             to="/register"
+            onMouseEnter={() => prefetchRoute('/register')}
+            onFocus={() => prefetchRoute('/register')}
             className="px-4 py-2 text-sm font-semibold text-white bg-blue-700 rounded-lg hover:bg-blue-800 transition-colors whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700"
           >
             Get Started

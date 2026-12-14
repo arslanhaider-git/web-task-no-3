@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
-import aboutTeamImg from '../../assets/images/novalearn_about_team_1796798222006.jpg';
+import aboutTeamImg from '../../assets/images/novalearn_about_team_1796798222006.webp';
 import { ABOUT_GOALS, HERO_STATS, TEAM_MEMBERS } from '../../data/learningData';
 
 export default function About() {
@@ -28,10 +28,10 @@ export default function About() {
                 <img
                   src={aboutTeamImg}
                   alt="NovaLearn curriculum designers and educators reviewing wireframes together"
-                  width={1200}
-                  height={896}
+                  width={960}
+                  height={717}
                   fetchPriority="high"
-                  decoding="async"
+                  decoding="sync"
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover"
                 />
